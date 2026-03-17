@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel Secure Dev"
+  short_description: "Parallel implementation, review, and security workflow"
+  default_prompt: "Use $parallel-secure-dev to plan work in parallel tracks, implement changes, review for security and regressions, and verify results."

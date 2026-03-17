@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parallel-secure-dev-agent"
+version = "0.1.0"
+description = "A secure-by-default CLI that plans delivery, review, security, and verification workstreams in parallel."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+parallel-secure-dev-agent = "parallel_secure_dev_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
